@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which F5 AI Guardrails installations still need review? | AI Cybersecurity Review</title>
+<meta name="description" content="F5’s revised vulnerability record drops a condition about private network requests. For operators deciding which systems to patch, the running build matters more than a screenshot of that setting.">
+<link rel="canonical" href="https://ghostop.ai/ai-cybersecurity-review/articles/2026-12-11-f5-ai-guardrails-affected-builds/">
+<link rel="stylesheet" href="../../assets/magazine.css">
+<link rel="alternate" type="application/rss+xml" title="AI Cybersecurity Review" href="https://ghostop.ai/ai-cybersecurity-review/feed.xml">
+<meta property="og:site_name" content="AI Cybersecurity Review">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Which F5 AI Guardrails installations still need review?">
+<meta property="og:description" content="F5’s revised vulnerability record drops a condition about private network requests. For operators deciding which systems to patch, the running build matters more than a screenshot of that setting.">
+<meta property="og:url" content="https://ghostop.ai/ai-cybersecurity-review/articles/2026-12-11-f5-ai-guardrails-affected-builds/">
+<meta property="og:image" content="https://ghostop.ai/ai-cybersecurity-review/assets/f5-admin-network.webp">
+<meta property="og:image:alt" content="Blue Ethernet cables plugged into a network switch">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Which F5 AI Guardrails installations still need review?","description":"F5’s revised vulnerability record drops a condition about private network requests. For operators deciding which systems to patch, the running build matters more than a screenshot of that setting.","datePublished":"2026-12-11","author":{"@type":"Organization","name":"AI Cybersecurity Review editorial desk"},"publisher":{"@type":"Organization","name":"AI Cybersecurity Review","url":"https://ghostop.ai/ai-cybersecurity-review/"},"image":["https://ghostop.ai/ai-cybersecurity-review/assets/f5-admin-network.webp"],"mainEntityOfPage":"https://ghostop.ai/ai-cybersecurity-review/articles/2026-12-11-f5-ai-guardrails-affected-builds/"}</script>
+</head>
+<body class="security">
+<a class="skip" href="#content">Skip to content</a>
+<header>
+<div class="stripe"><div class="wrap folio"><span>Security for AI systems, agents &amp; integrations</span><time datetime="2026-12">December 2026</time></div></div>
+<div class="wrap mast"><a href="../../"><b>AICR</b><span>AI Cybersecurity Review</span></a></div>
+<nav aria-label="Magazine sections"><div class="wrap"><a href="../../#current-issue">Current issue</a><a href="../../#archive">Security operations archive</a><a href="../../about-our-founder/">About our founder</a><a href="#masthead">Masthead</a></div></nav>
+</header>
+<main class="wrap" id="content">
+<article class="feature">
+<small>AI security operations · News analysis · <time datetime="2026-12-11">December 11, 2026</time></small>
+<h1>Which F5 AI Guardrails installations still need review?</h1><p class="deck">F5’s revised vulnerability record drops a condition about private network requests. For operators deciding which systems to patch, the running build matters more than a screenshot of that setting.</p>
+<img class="article-photo" src="../../assets/f5-admin-network.webp" alt="Blue Ethernet cables plugged into a network switch" fetchpriority="high">
+<small>Illustrative photograph by <a href="https://www.pexels.com/photo/plastic-connectors-in-electronic-switch-on-server-4657256/">Brett Sayles on Pexels</a>.</small>
+<div class="prose">
+<p>An administrator who checked F5’s December 9 advisory could reasonably have started with a yes-or-no question: does this installation allow workflows to reach private URLs? A day later, F5 removed that condition from its vulnerability record. If the answer was “off” and the ticket was closed, the security team has a reason to reopen it.</p>
+<p>The issue, CVE-2026-144435, affects the administrative web interface of F5 AI Guardrails and Red Team. F5 says a signed-in user with high-level administrative access could cause the product to make web requests to services on its local network. <a href="https://my.f5.com/manage/s/article/K000163962">F5 confirmed exploitation</a> and credited its own team with finding the flaw. The AI connection is the affected software, which helps teams protect and test AI applications. F5’s account does not identify an AI tool used by an attacker.</p>
+<h2>What changed between the two records?</h2>
+<p><a href="https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/">SecurityWeek’s coverage</a> described the non-default setting in F5’s initial disclosure. The <a href="https://github.com/CVEProject/cvelistV5/blob/d1432790b2a28604e65c301263a3de1adf740f2b/cves/2026/144xxx/CVE-2026-144435.json">earlier F5-authored CVE record</a> included it, as did the December 9 support advisory. In its <a href="https://github.com/CVEProject/cvelistV5/commit/4739ca6b1cd3758f52517b41f199331ed16abcf1">December 10 revision</a>, F5 removed the setting from the description and retained the administrative-access requirement. The affected version range also stayed the same: 10.102.0.7 up to, but excluding, 10.160.5.1. F5 has not identified the configuration of an exploited installation.</p>
+<p>CISA’s <a href="https://github.com/cisagov/kev-data/blob/ab3a5e4e686c3b4803f8cb8833f3a021fcae8c7c/known_exploited_vulnerabilities.csv">dated catalog entry</a> still carries the earlier wording. It lists December 23 as the federal remediation deadline. For an operator deciding whether an in-range installation is clear, the narrower description and a configuration screenshot leave too much unanswered.</p>
+<h2>What would close the ticket?</h2>
+<p>Record the running build on each instance, including a standby that could receive traffic after failover. Keep builds in the affected range on the worklist regardless of the private-URL setting. Apply F5’s supported update and read the version back from each running instance. For a hosted deployment, ask the operator to identify the build and when that instance was updated.</p>
+<p>The update settles the version question. To review the period before it took effect, compare privileged sign-ins and workflow changes with outbound connection records. Have the workflow owner explain any unexpected destination. If logging did not cover that period, record the gap alongside the patch evidence.</p>
+<p>A <a href="https://grafana.com/security/security-advisories/cve-2026-19516/">separate Grafana MCP advisory</a> illustrates why the account review matters. In Grafana’s case the relevant permission was the ability to invoke a tool. F5 specifies high-level access to the administrative interface. Both cases raise a question about access to internal services, but the list of people whose activity an operator should review starts in a different place.</p>
+</div></article>
+<aside class="continue"><small>Also in this issue</small><a href="../2026-12-10-ai-connector-revocation/">After an AI connector is disconnected, who can still read the files? →</a></aside>
+</main>
+<footer id="masthead"><p>AI Cybersecurity Review · December 2026 edition</p><p>This publication shares ownership with GhostOp Security and Pro Booking Desk. Editors select coverage independently. Paid placements are labeled, and coverage of an affiliated company discloses the relationship.</p></footer>
+</body></html>
