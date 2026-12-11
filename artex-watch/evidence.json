@@ -664,6 +664,19 @@
       ],
       "tags": [],
       "date": "2026-10-02"
+    },
+    {
+      "publisher": "Accenture APEX Labs",
+      "title": "Same techniques, machine speed: lessons from an ARTEX-style financial sector intrusion",
+      "url": "https://accenture.github.io/cyber-intelligence/artex-intrusion/",
+      "records": [],
+      "tags": [
+        "Campaign research",
+        "Detection",
+        "Finance",
+        "United States"
+      ],
+      "date": ""
     }
   ]
 }
