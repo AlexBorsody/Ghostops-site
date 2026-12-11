@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One GET request and two IIS fixes. Which one did you install? | AI Cybersecurity Review</title>
+<meta name="description" content="NemesIIS attacks put classic ASP.NET servers at risk. A second Microsoft fix landed two days later. Here’s how to verify the right update and investigate the time before it took effect.">
+<link rel="canonical" href="https://ghostop.ai/ai-cybersecurity-review/articles/2026-12-10-iis-nemesiis-patch-verification/">
+<link rel="stylesheet" href="../../assets/magazine.css">
+<link rel="alternate" type="application/rss+xml" title="AI Cybersecurity Review" href="https://ghostop.ai/ai-cybersecurity-review/feed.xml">
+<meta property="og:site_name" content="AI Cybersecurity Review">
+<meta property="og:type" content="article">
+<meta property="og:title" content="One GET request and two IIS fixes. Which one did you install?">
+<meta property="og:description" content="NemesIIS attacks put classic ASP.NET servers at risk. A second Microsoft fix landed two days later. Here’s how to verify the right update and investigate the time before it took effect.">
+<meta property="og:url" content="https://ghostop.ai/ai-cybersecurity-review/articles/2026-12-10-iis-nemesiis-patch-verification/">
+<meta property="og:image" content="https://ghostop.ai/ai-cybersecurity-review/assets/att-network-recovery.webp">
+<meta property="og:image:alt" content="Rows of server racks in a data center">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"One GET request and two IIS fixes. Which one did you install?","description":"NemesIIS attacks put classic ASP.NET servers at risk. A second Microsoft fix landed two days later. Here’s how to verify the right update and investigate the time before it took effect.","datePublished":"2026-12-10","author":{"@type":"Organization","name":"AI Cybersecurity Review editorial desk"},"publisher":{"@type":"Organization","name":"AI Cybersecurity Review","url":"https://ghostop.ai/ai-cybersecurity-review/"},"image":["https://ghostop.ai/ai-cybersecurity-review/assets/att-network-recovery.webp"],"mainEntityOfPage":"https://ghostop.ai/ai-cybersecurity-review/articles/2026-12-10-iis-nemesiis-patch-verification/"}</script>
+</head>
+<body class="security">
+<a class="skip" href="#content">Skip to content</a>
+<header>
+<div class="stripe"><div class="wrap folio"><span>Security for AI systems, agents &amp; integrations</span><time datetime="2026-12">December 2026</time></div></div>
+<div class="wrap mast"><a href="../../"><b>AICR</b><span>AI Cybersecurity Review</span></a></div>
+<nav aria-label="Magazine sections"><div class="wrap"><a href="../../#current-issue">Current issue</a><a href="../../#archive">Security operations archive</a><a href="../../about-our-founder/">About our founder</a><a href="#masthead">Masthead</a></div></nav>
+</header>
+<main class="wrap" id="content">
+<article class="feature">
+<small>Breaking news · IIS security · <time datetime="2026-12-10">December 10, 2026</time></small>
+<h1>One GET request and two IIS fixes. Which one did you install?</h1><p class="deck">NemesIIS attacks put classic ASP.NET servers at risk. A second Microsoft fix landed two days later. Here’s how to verify the right update and investigate the time before it took effect.</p>
+<img class="article-photo" src="../../assets/att-network-recovery.webp" alt="Rows of server racks in a data center" fetchpriority="high">
+<small>Illustrative photograph · <a href="https://www.pexels.com/photo/325229/">Pexels</a></small>
+<div class="prose">
+<p>Two Windows administrators can both say “we patched IIS on Thursday” and mean different things. In affected configurations, NemesIIS (CVE-2026-142748) can let an unauthenticated web request run code in classic ASP.NET on .NET Framework under IIS. <a href="https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/">BleepingComputer reported the single-GET attack</a>. <a href="https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet">Huntress observed successful command execution beginning December 9</a>. An emergency Windows update on December 10 addresses a separate IIS flaw, CVE-2026-105519.</p>
+<p><a href="https://www.slcyber.io/research/nemesiis">Searchlight Cyber researcher Adam Kues</a> discovered NemesIIS using Codex and OpenAI’s Daybreak models. In <a href="https://openai.com/index/vulnerability-response-with-ai/">OpenAI’s controlled tests</a>, its Exchange server allowed code execution without a sign-in. Its SharePoint server required an account allowed to add or edit site content. The same component warranted checking both products, but the two configurations presented different risks. The researchers documented AI’s role in discovery and assessment.</p>
+<h2>Which update reached this server?</h2>
+<p>For NemesIIS, inventory the Windows release and installed .NET Framework version for each affected host. Use <a href="https://learn.microsoft.com/en-us/dotnet/framework/release-notes/2026/12-08-december-cumulative-update">Microsoft’s December 8 release table</a> to identify the applicable Framework update, verify installation on the host and complete the required restart. Microsoft distinguishes the KB number used to offer an update from the version-specific KB an administrator should expect to find installed. A dashboard showing the parent update was offered leaves that question open.</p>
+<p>The <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519">December 10 advisory</a> concerns access restrictions on certain IIS applications using ASP.NET Forms authentication. Track the Windows out-of-band fix separately for applicable hosts. Huntress distinguishes Microsoft’s report of active exploitation of the second flaw from what Huntress had observed among its own customers. Its NemesIIS incident counts belong to the first CVE.</p>
+<h2>What happened before the restart?</h2>
+<p>Record when each affected node restarted with the fix. Preserve its IIS and endpoint logs, then review the period before that time for unexpected activity by the web worker or evidence of persistence. A GET entry alone cannot tell an investigator whether code ran or who sent the request. Correlate the request time with endpoint evidence. If it indicates execution, isolate the system through the incident team and assess what its service identity could access.</p>
+<p><a href="https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519">Microsoft also advises investigating possible ASP.NET machine-key exposure</a> when compromise is suspected. Stolen keys may preserve access after patching. Plan the rotation of compromised keys with the application owner, since the change can affect authentication and protected data.</p>
+<h2>A useful precedent</h2>
+<p>Microsoft’s <a href="https://learn.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-034">2015 HTTP.sys bulletin</a> also concerned a Windows server receiving a crafted HTTP request. That update repaired the HTTP.sys driver. NemesIIS concerns classic ASP.NET’s compilation pipeline. For a team running AI services on Windows infrastructure, the same inventory question applies to the hosting tier: which component handled the request, and what evidence shows its fix is running?</p>
+</div></article>
+<aside class="continue"><small>Also in this issue</small><a href="../2026-12-10-ai-connector-revocation/">After an AI connector is disconnected, who can still read the files? →</a></aside>
+</main>
+<footer id="masthead"><p>AI Cybersecurity Review · December 2026 edition</p><p>This publication shares ownership with GhostOp Security and Pro Booking Desk. Editors select coverage independently. Paid placements are labeled, and coverage of an affiliated company discloses the relationship.</p></footer>
+</body></html>

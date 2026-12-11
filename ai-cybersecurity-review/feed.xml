@@ -7,6 +7,12 @@
     <language>en-us</language>
     <atom:link href="https://ghostop.ai/ai-cybersecurity-review/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>One GET request and two IIS fixes. Which one did you install?</title>
+      <link>https://ghostop.ai/ai-cybersecurity-review/articles/2026-12-10-iis-nemesiis-patch-verification/</link>
+      <guid isPermaLink="false">aicr:article:2026-12-10-iis-nemesiis-patch-verification</guid>
+      <description>NemesIIS attacks put classic ASP.NET servers at risk. A second Microsoft fix landed two days later. Here’s how to verify the right update and investigate the time before it took effect.</description>
+    </item>
+    <item>
       <title>After an AI connector is disconnected, who can still read the files?</title>
       <link>https://ghostop.ai/ai-cybersecurity-review/articles/2026-12-10-ai-connector-revocation/</link>
       <guid isPermaLink="false">aicr:article:2026-12-10-ai-connector-revocation</guid>
