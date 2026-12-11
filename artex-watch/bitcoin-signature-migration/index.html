@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why Matt Corallo might sell the bitcoin he’s held since 2011 | ARTEX Watch</title>
+  <meta name="description" content="A Bitcoin Core developer has given himself until March to see whether holders can move their coins to stronger signatures. A wallet update alone can’t move them.">
+  <meta name="theme-color" content="#f7f5ec">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Why Matt Corallo might sell the bitcoin he’s held since 2011">
+  <meta property="og:description" content="A Bitcoin Core developer has given himself until March to see whether holders can move their coins to stronger signatures. A wallet update alone can’t move them.">
+  <meta property="og:site_name" content="ARTEX Watch">
+  <meta property="og:url" content="https://ghostop.ai/artex-watch/bitcoin-signature-migration/">
+  <link rel="canonical" href="https://ghostop.ai/artex-watch/bitcoin-signature-migration/">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#story">Skip to article</a>
+  <header class="site-header">
+    <a class="publication-link" href="../">ARTEX Watch</a>
+    <nav aria-label="Sections"><a href="../#briefs">Briefs</a><a href="../#explorer">Explorer</a><a href="../#about">About</a></nav>
+  </header>
+  <main>
+    <article class="story" id="story">
+      <header>
+        <p class="meta">Cryptography · <time datetime="2026-12-11">December 11, 2026</time></p>
+        <h1>Why Matt Corallo might sell the bitcoin he’s held since 2011</h1>
+        <p class="deck">Bitcoin can agree on a stronger way to sign transactions and still leave years of savings under the old rules. That gap is what worries Corallo.</p>
+      </header>
+      <p>Matt Corallo has held bitcoin since 2011. By March 2027, he wants to see developers agree on a security upgrade and holders move a substantial amount of bitcoin to stronger protection. If developers are still debating the plan and holders have barely moved, the Bitcoin Core developer says he will almost certainly sell coins he has kept for fifteen years. March is personal. The network has no agreed activation date. <a href="https://x.com/TheBlueMatt/status/2130799236312908217">Corallo’s post</a> · <a href="https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244">The Block’s reporting</a></p>
+      <h2>What changed in December</h2>
+      <p>When you spend bitcoin, your wallet signs a transaction. Other participants can check that signature without seeing your private key. Today that check relies on the mathematics of an elliptic curve called secp256k1. A weakness in that math would matter even if the ledger itself continued recording transactions exactly as designed.</p>
+      <p>On December 5, Anthropic and OpenAI said their researchers had independently found weaknesses in some widely used cryptography while testing unreleased models. The labs said the findings posed no immediate threat to the public and said the findings left NIST’s post-quantum standards unaffected. They did not name Bitcoin’s curve or report forging a Bitcoin signature. That leaves developers making a timing decision with incomplete evidence. <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">The labs’ joint disclosure</a></p>
+      <h2>What a wallet update leaves behind</h2>
+      <p>Imagine a hardware wallet that has sat in a drawer for ten years. Its owner could install new firmware tomorrow. The conditions for spending those old coins would still be the ones recorded on the network when the owner received them. Changing those conditions takes a transaction. Someone with authority to spend the coins must move them to the new type of address.</p>
+      <p>A design published December 7 would give wallets that destination. It includes a way to spend using SHRINCS, a signature scheme based on hashes, and lets wallets use a larger elliptic curve called P-521 while keeping a hash-based fallback. The authors leave open what happens to coins whose owners never move them. Freezing old coins would require a separate decision. <a href="https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338">The proposed upgrade</a></p>
+      <h2>How to tell whether a migration is happening</h2>
+      <p>Kevin Loaec, whose company Wizardsardine builds Bitcoin security software, questioned whether even half the coins could move in a year. He pointed to transaction fees, the space transactions take up and the signing devices people already own. Each of those constraints shows up after developers settle on the math. <a href="https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244">The exchange with Corallo</a></p>
+      <p>The first public milestone is closer than March. Nine developers, including Corallo, aim to have draft proposals ready for review by the end of January. After that, look for wallet makers demonstrating that customers can both receive and spend with the new format. If the network adopts it, anyone can use the ledger to measure how much bitcoin holders have actually moved. That is the number Corallo wants to see by March. <a href="https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166">The developers’ January target</a></p>
+    </article>
+  </main>
+  <footer><a href="../">ARTEX Watch</a><a href="https://ghostop.ai/ai-cybersecurity-review/">AI Cybersecurity Review ↗</a></footer>
+</body>
+</html>

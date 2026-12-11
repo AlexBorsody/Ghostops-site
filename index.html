@@ -720,7 +720,8 @@
     @media (max-width: 700px) {
       .shell { width: min(var(--max), calc(100% - 28px)); }
       .topbar-inner { min-height: 56px; }
-      .wordmark small, nav a:not(.nav-call) { display: none; }
+      .wordmark small, nav a:not(.nav-call):not(.agency-link) { display: none; }
+      .topbar-inner nav { gap: .65rem; }
       .hero { padding: 58px 0 46px; gap: 46px; }
       .hero h1 { font-size: clamp(44px, 13.3vw, 66px); }
       .lede { font-size: 17px; }
@@ -803,6 +804,7 @@
         <span>GhostOp</span><small>/ ghost in the machine</small>
       </a>
       <nav aria-label="Primary navigation">
+        <a class="agency-link" href="https://security.ghostop.ai/" aria-label="GhostOp Security">Security</a>
         <a href="#studio">Studio</a>
         <a href="#labs">Labs</a>
         <a href="#patterns">Patterns</a>
@@ -818,12 +820,12 @@
         <p class="eyebrow">Independent creative technology / AI futures studio</p>
         <h1 id="hero-title">What comes <span>after software?</span></h1>
         <p class="lede">When software can be generated on demand, the app is no longer the most interesting thing you can sell. We explore the next model: transparent, customer-owned capabilities, built with AI and grounded in architecture, security, and proof.</p>
-        <p class="thesis">Show the machinery. Protect the secrets. Build what comes next.</p>
+        <p class="thesis">Our cybersecurity agency works with small and midsize businesses.</p>
         <div class="actions">
-          <a class="button" href="/blog/software-becomes-instructions/">Read the thesis
+          <a class="button" href="https://security.ghostop.ai/">Visit GhostOp Security
             <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10h13M12 5.5 16.5 10 12 14.5" stroke="currentColor" stroke-width="1.6"/></svg>
           </a>
-          <a class="button secondary" href="#studio">Explore the studio</a>
+          <a class="button secondary" href="/blog/software-becomes-instructions/">Read the thesis</a>
         </div>
       </div>
 
@@ -1031,7 +1033,7 @@
           </div>
         </div>
         <footer>
-          <span>GhostOp / Technical product studio · <a href="https://stemandsignal.com/">Stem &amp; Signal</a></span>
+          <span>GhostOp / Technical product studio · <a href="https://security.ghostop.ai/">GhostOp Security</a> · <a href="https://stemandsignal.com/">Stem &amp; Signal</a></span>
           <span>Find the signal. Make it real.</span>
         <a href="https://www.linkedin.com/company/ghostop-ai/">GhostOp.ai on LinkedIn</a></footer>
       </div>
