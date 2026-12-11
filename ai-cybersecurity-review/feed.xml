@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Cybersecurity Review</title>
+    <link>https://ghostop.ai/ai-cybersecurity-review/</link>
+    <description>Independent reporting on permissions, incident response and recovery for teams operating AI systems, agents and integrations.</description>
+    <language>en-us</language>
+    <atom:link href="https://ghostop.ai/ai-cybersecurity-review/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>After an AI connector is disconnected, who can still read the files?</title>
+      <link>https://ghostop.ai/ai-cybersecurity-review/articles/2026-12-10-ai-connector-revocation/</link>
+      <guid isPermaLink="false">aicr:article:2026-12-10-ai-connector-revocation</guid>
+      <description>A disconnect button, an OAuth grant and a scheduled job can each tell a different story. A read-only test gives the incident desk evidence it can use.</description>
+    </item>
+    <item>
+      <title>Cloudflare had a good configuration file. First it had to stop the next bad one.</title>
+      <link>https://ghostop.ai/ai-cybersecurity-review/articles/2026-12-10-cloudflare-rollback/</link>
+      <guid isPermaLink="false">osr:article:2026-12-10-cloudflare-rollback</guid>
+      <description>A closer look at the six minutes between stopping automatic updates and restoring most service during the November 2025 outage.</description>
+    </item>
+    <item>
+      <title>AT&amp;T fixed the configuration. Its customers still couldn’t reconnect.</title>
+      <link>https://ghostop.ai/ai-cybersecurity-review/articles/att-network-recovery/</link>
+      <guid isPermaLink="false">osr:article:att-network-recovery</guid>
+      <description>The network was back. Millions of devices still had to register.</description>
+    </item>
+    <item>
+      <title>A lost phone signal can be the first sign of an account takeover</title>
+      <link>https://ghostop.ai/ai-cybersecurity-review/articles/sim-swap-account-recovery/</link>
+      <guid isPermaLink="false">osr:article:sim-swap-account-recovery</guid>
+      <description>Britain’s cyber agency warns that a hijacked number can receive the codes a business relies on to recover its accounts.</description>
+    </item>
+    <item>
+      <title>Principal’s shutdown left employers with a second job: explaining the interruption</title>
+      <link>https://ghostop.ai/ai-cybersecurity-review/articles/principal-service-restoration/</link>
+      <guid isPermaLink="false">osr:article:principal-service-restoration</guid>
+      <description>The retirement recordkeeper’s plan notice shows what a service outage looks like from the employer’s side.</description>
+    </item>
+    <item>
+      <title>Microsoft issues an emergency mitigation for on-premises Exchange</title>
+      <link>https://ghostop.ai/ai-cybersecurity-review/articles/exchange-december-mitigation/</link>
+      <guid isPermaLink="false">osr:article:exchange-december-mitigation</guid>
+      <description>Exchange Online is outside the scope of the December advisory. On-premises administrators have a deployment to verify.</description>
+    </item>
+    <item>
+      <title>The invoice is real. Who changed the bank account?</title>
+      <link>https://ghostop.ai/ai-cybersecurity-review/articles/invoice-payment-callback/</link>
+      <guid isPermaLink="false">osr:article:invoice-payment-callback</guid>
+      <description>A familiar email thread can carry unfamiliar payment instructions. The most consequential check happens outside the inbox.</description>
+    </item>
+    <item>
+      <title>When the explanation changes, what else changes?</title>
+      <link>https://ghostop.ai/ai-cybersecurity-review/articles/vendor-incident-reports/</link>
+      <guid isPermaLink="false">osr:article:vendor-incident-reports</guid>
+      <description>What the Exchange Online review reveals about facts, theories and customer decisions.</description>
+    </item>
+    <item>
+      <title>The first call after a misdirected payment</title>
+      <link>https://ghostop.ai/ai-cybersecurity-review/articles/misdirected-payment/</link>
+      <guid isPermaLink="false">osr:article:misdirected-payment</guid>
+      <description>What to have ready when you call the bank to recall a transfer.</description>
+    </item>
+    <item>
+      <title>Test the handoff before a payment is due</title>
+      <link>https://ghostop.ai/ai-cybersecurity-review/articles/supplier-change-drill/</link>
+      <guid isPermaLink="false">osr:article:supplier-change-drill</guid>
+      <description>Run a ten-minute payment drill with the person who covers leave.</description>
+    </item>
+  </channel>
+</rss>

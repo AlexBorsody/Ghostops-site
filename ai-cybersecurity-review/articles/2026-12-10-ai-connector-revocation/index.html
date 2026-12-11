@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>After an AI connector is disconnected, who can still read the files? | AI Cybersecurity Review</title>
+<meta name="description" content="A disconnect button, an OAuth grant and a scheduled job can each tell a different story. A read-only test gives the incident desk evidence it can use.">
+<link rel="canonical" href="https://alexborsody.github.io/operational-security-review/articles/2026-12-10-ai-connector-revocation/">
+<link rel="stylesheet" href="../../assets/magazine.css">
+<link rel="alternate" type="application/rss+xml" title="AI Cybersecurity Review" href="../../feed.xml">
+<meta property="og:site_name" content="AI Cybersecurity Review">
+<meta property="og:type" content="article">
+<meta property="og:title" content="After an AI connector is disconnected, who can still read the files?">
+<meta property="og:description" content="A disconnect button, an OAuth grant and a scheduled job can each tell a different story. A read-only test gives the incident desk evidence it can use.">
+<meta property="og:url" content="https://ghostop.ai/ai-cybersecurity-review/articles/2026-12-10-ai-connector-revocation/">
+<meta property="og:image" content="https://ghostop.ai/ai-cybersecurity-review/assets/att-network-recovery.webp">
+<meta property="og:image:alt" content="Rows of server racks in a data center">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"After an AI connector is disconnected, who can still read the files?","description":"A disconnect button, an OAuth grant and a scheduled job can each tell a different story. A read-only test gives the incident desk evidence it can use.","datePublished":"2026-12-10","author":{"@type":"Organization","name":"AI Cybersecurity Review editorial desk"},"publisher":{"@type":"Organization","name":"AI Cybersecurity Review","url":"https://alexborsody.github.io/operational-security-review/"},"image":["https://alexborsody.github.io/operational-security-review/assets/att-network-recovery.webp"],"mainEntityOfPage":"https://alexborsody.github.io/operational-security-review/articles/2026-12-10-ai-connector-revocation/"}</script>
+</head>
+<body class="security">
+<a class="skip" href="#content">Skip to content</a>
+<header>
+<div class="stripe"><div class="wrap folio"><span>Security for AI systems, agents &amp; integrations</span><time datetime="2026-12">December 2026</time></div></div>
+<div class="wrap mast"><a href="../../"><b>AICR</b><span>AI Cybersecurity Review</span></a></div>
+<nav aria-label="Magazine sections"><div class="wrap"><a href="../../#current-issue">Current issue</a><a href="../../#archive">Security operations archive</a><a href="../../about-our-founder/">About our founder</a><a href="#masthead">Masthead</a></div></nav>
+</header>
+<main class="wrap" id="content">
+<article class="feature">
+<small>AI security operations · Analysis · <time datetime="2026-12-10">December 10, 2026</time></small>
+<h1>After an AI connector is disconnected, who can still read the files?</h1><p class="deck">A disconnect button, an OAuth grant and a scheduled job can each tell a different story. A read-only test gives the incident desk evidence it can use.</p>
+<img class="article-photo" src="../../assets/att-network-recovery.webp" alt="Rows of server racks in a data center" fetchpriority="high">
+<small>Illustrative photograph · <a href="https://www.pexels.com/photo/325229/">Pexels</a></small>
+<div class="prose">
+<p>Suppose an administrator disconnects a document search tool from an AI assistant on Friday. On Monday, a scheduled digest quotes the same document. Did the assistant read the file again? The answer changes the response. A fresh read calls for a review of permissions. An old excerpt calls for a review of what the digest retained. Both can produce the same sentence.</p>
+<h2>Follow the authorization for each read</h2>
+<p>Consider an assistant that uses the Model Context Protocol (MCP) over HTTP to reach a file service. In the protocol’s authorization specification, the assistant’s client presents a token intended for the MCP server. When that server calls a separate API using OAuth, it uses a separate token issued for that API. The file service may therefore record the connector or another application identity as the reader. The identity shown in the assistant is only the starting point for an investigation.</p>
+<p>For each connection, record which service issued the permission, who or what received it, and which resource it covers. Do the same for any scheduled job that can open the file. That record tells a responder which administrators to call when one of the identities has to be retired.</p>
+<h2>What a successful revocation receipt establishes</h2>
+<p>OAuth gives a revocation endpoint good reason to return the same HTTP 200 response for two outcomes. The server may have revoked a valid token, or the submitted token may already have been invalid. RFC 7009 also allows a provider to decide whether revoking an access token cancels the associated refresh token, which can be used to obtain new access tokens. The standard acknowledges a possible delay while different servers learn about a revocation. A green response alone cannot settle what a separate job can read.</p>
+<h2>A read-only check with a fresh detail</h2>
+<p>For a hypothetical offboarding exercise, use a test account and a harmless document containing a made-up project code. Confirm that the interactive assistant and, if one exists, its scheduled digest can each return the code. Record the file service’s identity and time for those reads.</p>
+<p>Have the administrator use the normal disconnect control, record the time, and then change the code in the test document. Run the same ordinary product tasks without reconnecting or approving a new prompt. If a task returns the new code, check the file service’s access history for a matching read and identify the account behind it. If it returns the old code, trace the saved output or search index. A missing log entry leaves the source of the read unresolved.</p>
+<p>A useful closure note says exactly which account lost access to which file, when that was observed, and who owns any retained copies. The next person on call can act on that sentence.</p>
+<p class="source">Sources · <a href="https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization#token-audience-binding-and-validation">Model Context Protocol, token audience binding and validation</a> · <a href="https://www.rfc-editor.org/rfc/rfc7009.html#section-2.1">IETF RFC 7009, revocation request and response</a>.</p>
+</div></article>
+<aside class="continue"><small>From the security operations archive</small><a href="../2026-12-10-cloudflare-rollback/">Cloudflare had a good configuration file. First it had to stop the next bad one. →</a></aside>
+</main>
+<footer id="masthead"><p>AI Cybersecurity Review · December 2026 edition</p><p>This publication shares ownership with GhostOp Security and Pro Booking Desk. Editors select coverage independently. Paid placements are labeled, and coverage of an affiliated company discloses the relationship.</p></footer>
+</body></html>
