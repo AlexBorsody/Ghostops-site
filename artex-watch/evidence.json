@@ -1,0 +1,459 @@
+{
+  "updated": "2026-12-11",
+  "records": [
+    {
+      "id": "kr",
+      "title": "South Korean bank data theft",
+      "status": "Confirmed compromise",
+      "summary": "The FBI puts the personal-data exposure at approximately 67,000 people across the campaign. This is a count of people, not banks.",
+      "tags": [
+        "Finance",
+        "South Korea",
+        "Data theft"
+      ]
+    },
+    {
+      "id": "cw",
+      "title": "ConnectWise Cloud Backup",
+      "status": "Confirmed compromise",
+      "summary": "Microsoft documented a supply-chain compromise. The FBI described attempted sign-ins across more than 2,250 downstream tenants. Successful access to every tenant has not been established.",
+      "tags": [
+        "Supply chain",
+        "Cloud services",
+        "Storm-0940"
+      ]
+    },
+    {
+      "id": "vp",
+      "title": "VAPOR PANDA espionage campaign",
+      "status": "Confirmed compromise",
+      "summary": "CrowdStrike reported additional compromises and roughly 290 organizations targeted. The number of organizations successfully breached remains undisclosed.",
+      "tags": [
+        "Espionage",
+        "VAPOR PANDA",
+        "Government"
+      ]
+    },
+    {
+      "id": "st",
+      "title": "Storm-3358 targets financial institutions",
+      "status": "Targeting observed",
+      "summary": "Microsoft tracked targeting of financial organizations in Southeast Asia and elsewhere. This record does not assign a breach total.",
+      "tags": [
+        "Finance",
+        "Southeast Asia",
+        "Storm-3358"
+      ]
+    },
+    {
+      "id": "keys",
+      "title": "Public repository credential hunting",
+      "status": "Activity observed",
+      "summary": "Microsoft documented searches for exposed credentials in public code repositories. A discovered credential alone does not establish a victim breach.",
+      "tags": [
+        "Credentials",
+        "Cloud services"
+      ]
+    },
+    {
+      "id": "ios",
+      "title": "ARTEX activity against application signing systems",
+      "status": "Confirmed compromise",
+      "summary": "Check Point documented access to systems and interest in iOS signing material. Its reporting distinguishes observed access from the possible resale of certificates.",
+      "tags": [
+        "Mobile",
+        "Credentials",
+        "Supply chain"
+      ]
+    },
+    {
+      "id": "aws",
+      "title": "AI service credentials tracked by Amazon",
+      "status": "Activity observed",
+      "summary": "Amazon linked ARTEX activity observed through decoy sensors to a campaign seeking credentials for AI services. This record tracks the campaign without assigning a victim count.",
+      "tags": [
+        "Credentials",
+        "Cloud services"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "publisher": "CrowdStrike",
+      "title": "New Details on VAPOR PANDA’s Global ARTEX Campaign",
+      "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+      "records": [
+        "vp"
+      ],
+      "tags": [],
+      "date": "2026-12-10"
+    },
+    {
+      "publisher": "HOL.org",
+      "title": "One operator, a free AI hacking framework and about 200 prompts: CrowdStrike counts 290 organizations targeted",
+      "url": "https://hol.org/blog/vapor-panda-artex",
+      "records": [
+        "vp"
+      ],
+      "tags": [],
+      "date": "2026-12-10"
+    },
+    {
+      "publisher": "Crypto Briefing",
+      "title": "CrowdStrike says China-linked Vapor Panda used Artex AI framework to target about 290 organizations",
+      "url": "https://cryptobriefing.com/crowdstrike-vapor-panda-artex-ai-espionage/",
+      "records": [
+        "vp"
+      ],
+      "tags": [],
+      "date": ""
+    },
+    {
+      "publisher": "Microsoft",
+      "title": "AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/",
+      "records": [
+        "cw"
+      ],
+      "tags": [],
+      "date": "2026-10-21"
+    },
+    {
+      "publisher": "The Hacker News",
+      "title": "China-Linked Hackers Use ARTEX AI Agents in ConnectWise Supply Chain Attack",
+      "url": "https://thehackernews.com/2026/10/china-linked-hackers-use-artex-ai.html",
+      "records": [
+        "cw"
+      ],
+      "tags": [],
+      "date": ""
+    },
+    {
+      "publisher": "Cybersecurity Dive",
+      "title": "China-nexus actor linked to attack on ConnectWise Cloud Backup",
+      "url": "https://www.cybersecuritydive.com/news/china-nexus-actor-attack-connectwise-cloud-backup/833727/",
+      "records": [
+        "cw"
+      ],
+      "tags": [],
+      "date": ""
+    },
+    {
+      "publisher": "Reuters",
+      "title": "Chinese-linked hackers compromise ConnectWise, target hundreds in global attack, Microsoft says",
+      "url": "https://www.reuters.com/technology/chinese-linked-hackers-compromise-connectwise-target-hundreds-global-attack-2026-10-21/",
+      "records": [
+        "cw"
+      ],
+      "tags": [],
+      "date": "2026-10-21"
+    },
+    {
+      "publisher": "SecurityWeek",
+      "title": "China APT Uses AI Pentest Tool Artex in ConnectWise Attacks - SecurityWeek",
+      "url": "https://www.securityweek.com/china-apt-uses-ai-pentest-tool-artex-in-connectwise-attacks//",
+      "records": [
+        "cw"
+      ],
+      "tags": [],
+      "date": ""
+    },
+    {
+      "publisher": "TechCrunch",
+      "title": "Chinese hackers spied on thousands of companies after breaching IT giant ConnectWise",
+      "url": "https://techcrunch.com/2026/10/22/chinese-hackers-spied-on-thousands-of-companies-after-breaching-it-giant-connectwise/",
+      "records": [
+        "cw"
+      ],
+      "tags": [],
+      "date": "2026-10-22"
+    },
+    {
+      "publisher": "Reuters",
+      "title": "Chinese developer makes ARTEX AI agent closed-source after Korean bank hack",
+      "url": "https://www.reuters.com/world/china/chinese-developer-makes-artex-ai-agent-closed-source-after-korean-bank-hack-2026-10-09/",
+      "records": [
+        "kr"
+      ],
+      "tags": [],
+      "date": "2026-10-09"
+    },
+    {
+      "publisher": "Reuters",
+      "title": "South Korean banks were likely hacked by a China-based actor with an AI agent, CrowdStrike says",
+      "url": "https://www.reuters.com/world/suspect-behind-south-korea-bank-hacks-may-be-26-year-old-china-cybersecurity-2026-10-08/",
+      "records": [
+        "kr"
+      ],
+      "tags": [],
+      "date": "2026-10-08"
+    },
+    {
+      "publisher": "Herald Business",
+      "title": "Exclusive: Chinese AI tool ARTEX used in wave of bank hacks, probe finds - The Herald Business",
+      "url": "https://mbiz.heraldcorp.com/article/10892497",
+      "records": [
+        "kr"
+      ],
+      "tags": [],
+      "date": ""
+    },
+    {
+      "publisher": "The Wall Street Journal",
+      "title": "Hackers Use Chinese AI Tool to Hit South Korean Banks, Exposing New Risk",
+      "url": "https://www.wsj.com/world/asia/hackers-use-chinese-ai-tool-to-hit-south-korean-banks-exposing-new-risk-5d4d3885",
+      "records": [
+        "kr"
+      ],
+      "tags": [],
+      "date": ""
+    },
+    {
+      "publisher": "Reuters",
+      "title": "India flags Chinese-linked AI tools in hacking campaign against financial firms",
+      "url": "https://www.reuters.com/legal/government/india-flags-chinese-linked-ai-tools-hacking-campaign-against-financial-firms-2026-11-05/",
+      "records": [],
+      "tags": [
+        "Finance",
+        "India",
+        "Advisories"
+      ],
+      "date": "2026-11-05"
+    },
+    {
+      "publisher": "Microsoft",
+      "title": "ARTEX abuse expands as cybercriminals target financial sector",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/",
+      "records": [
+        "st"
+      ],
+      "tags": [],
+      "date": "2026-11-06"
+    },
+    {
+      "publisher": "Sophos",
+      "title": "Access granted: Backstage at an ARTEX financial campaign",
+      "url": "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign",
+      "records": [],
+      "tags": [
+        "Finance",
+        "Southeast Asia",
+        "Campaign research"
+      ],
+      "date": ""
+    },
+    {
+      "publisher": "Microsoft",
+      "title": "Threat actors use agentic AI tooling to find and abuse exposed secrets",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-AI-tooling-to-find-and-abuse-exposed-secrets/",
+      "records": [
+        "keys"
+      ],
+      "tags": [],
+      "date": "2026-11-05"
+    },
+    {
+      "publisher": "Check Point Research",
+      "title": "Hacking on Autopilot: Inside ARTEX Cybercrime Campaigns - Check Point Research",
+      "url": "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/",
+      "records": [
+        "ios"
+      ],
+      "tags": [],
+      "date": ""
+    },
+    {
+      "publisher": "Microsoft",
+      "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+      "records": [
+        "cw",
+        "keys"
+      ],
+      "tags": [
+        "Detection"
+      ],
+      "date": "2026-11-25"
+    },
+    {
+      "publisher": "Iru",
+      "title": "Iru Quarterly Threat Report: ARTEX and AI frameworks",
+      "url": "https://www.iru.com/blog/quarterly-threat-report-december-2026",
+      "records": [],
+      "tags": [
+        "Detection"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "publisher": "Texas Department of Banking",
+      "title": "Cyber Alert – Threat of ARTEX Autonomous Penetration Testing Framework",
+      "url": "https://www2.dob.texas.gov/sites/default/files/files/news/industrynotices/in2026-08.pdf#page=1",
+      "records": [],
+      "tags": [
+        "Finance",
+        "Advisories"
+      ],
+      "date": ""
+    },
+    {
+      "publisher": "BleepingComputer",
+      "title": "FBI warns ARTEX AI hacking tool is powering global cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
+      "records": [],
+      "tags": [
+        "Advisories"
+      ],
+      "date": "2026-11-15"
+    },
+    {
+      "publisher": "AhnLab",
+      "title": "AI-Discovered Vulnerabilities: PHP, ARTEX and October's Cyberattacks",
+      "url": "https://www.ahnlab.com/en/contents/content-center/36367",
+      "records": [],
+      "tags": [
+        "Campaign research"
+      ],
+      "date": ""
+    },
+    {
+      "publisher": "ZensLab",
+      "title": "A Month of ARTEX: Tracing an AI-Automated Attack Path",
+      "url": "https://www.zenslab.kr/en/blog/artex-ai-attack-timeline/",
+      "records": [],
+      "tags": [
+        "Campaign research"
+      ],
+      "date": ""
+    },
+    {
+      "publisher": "Vectra AI",
+      "title": "ARTEX in Real Attacks: Three Campaigns Since September by Lucie Cardiet",
+      "url": "https://www.vectra.ai/blog/artex-in-real-attacks-three-campaigns-since-september",
+      "records": [
+        "vp"
+      ],
+      "tags": [
+        "Campaign research"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "publisher": "BIS",
+      "title": "Update #10: ARTEX AI attack framework misused by…",
+      "url": "https://biscomputer.com/security-advisory-artex-open-source-agentic-artex-ai-attack-framework-misused-by/updates/10/",
+      "records": [
+        "cw"
+      ],
+      "tags": [
+        "Advisories"
+      ],
+      "date": ""
+    },
+    {
+      "publisher": "Critical Start",
+      "title": "Advisory on abuse of the ARTEX penetration-testing framework",
+      "url": "https://security.criticalstart.com/rs/586-OQG-630/images/%5BCS-SA-26-1103%5D%20ARTEX%20-%20Exploited%20Open%20Source%20Penetration%20Platform.pdf?version=0#page=2",
+      "records": [],
+      "tags": [
+        "Advisories"
+      ],
+      "date": ""
+    },
+    {
+      "publisher": "SOCNova",
+      "title": "ARTEX: Detection, IOCs and Defence",
+      "url": "https://www.socnova.com/artex-detection.html",
+      "records": [],
+      "tags": [
+        "Detection"
+      ],
+      "date": ""
+    },
+    {
+      "publisher": "CrowdStrike",
+      "title": "VAPOR PANDA uses ARTEX to scale a global campaign",
+      "url": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/",
+      "records": [
+        "vp"
+      ],
+      "tags": [],
+      "date": "2026-10-29"
+    },
+    {
+      "publisher": "CrowdStrike",
+      "title": "ARTEX activity against South Korean financial organizations",
+      "url": "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/",
+      "records": [
+        "kr"
+      ],
+      "tags": [],
+      "date": "2026-10-07"
+    },
+    {
+      "publisher": "FBI",
+      "title": "Threat overview of the ARTEX autonomous penetration testing framework",
+      "url": "https://www.ic3.gov/CSA/2026/261113.pdf",
+      "records": [
+        "kr",
+        "cw"
+      ],
+      "tags": [
+        "Advisories"
+      ],
+      "date": "2026-11-13"
+    },
+    {
+      "publisher": "CISA",
+      "title": "Defending against malicious use of agentic offensive frameworks",
+      "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/434989d",
+      "records": [],
+      "tags": [
+        "Advisories",
+        "Detection"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "publisher": "The Record",
+      "title": "CISA responds to AI-assisted attacks on government agencies",
+      "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+      "records": [],
+      "tags": [
+        "Government",
+        "Advisories"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "publisher": "Amazon",
+      "title": "Amazon observes ARTEX agents in cybercrime campaigns",
+      "url": "https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/",
+      "records": [
+        "aws"
+      ],
+      "tags": [],
+      "date": ""
+    },
+    {
+      "publisher": "Recorded Future",
+      "title": "TAG-217 targets South Korean financial services",
+      "url": "https://www.recordedfuture.com/de/blog/tag-217-artex-south-korean-banks",
+      "records": [
+        "kr"
+      ],
+      "tags": [],
+      "date": ""
+    },
+    {
+      "publisher": "Recorded Future",
+      "title": "Tracking the evolving infrastructure behind AI-assisted attacks",
+      "url": "https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure",
+      "records": [],
+      "tags": [
+        "Detection"
+      ],
+      "date": ""
+    }
+  ]
+}
