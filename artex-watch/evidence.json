@@ -454,6 +454,216 @@
         "Detection"
       ],
       "date": ""
+    },
+    {
+      "publisher": "CI-ISAC Australia",
+      "title": "CI-ISAC Raises Cyber Threat Level to ELEVATED",
+      "url": "https://ci-isac.org.au/resources-posts/ci-isac-raises-cyber-threat-level-to-elevated",
+      "records": [],
+      "tags": [
+        "Australia",
+        "Critical infrastructure",
+        "Advisories"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "publisher": "The Guardian",
+      "title": "As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now?",
+      "url": "https://www.theguardian.com/technology/2026/dec/10/australia-cyber-attack-woolworths-auspost-explained",
+      "records": [],
+      "tags": [
+        "Australia",
+        "Critical infrastructure"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "publisher": "U.S. House Committee on Homeland Security",
+      "title": "Not If, But When: Frontier AI, Encryption Risks, and America's Readiness for a Major Incident (written testimony)",
+      "url": "https://homeland.house.gov/wp-content/uploads/2026/12/2026-12-10-CIP-HRG-Testimony.pdf",
+      "records": [],
+      "tags": [
+        "Government",
+        "Critical infrastructure"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "publisher": "Nextgov/FCW",
+      "title": "Cyber Command, other Defense Department systems targeted by foreign hackers, people familiar say",
+      "url": "https://www.nextgov.com/cybersecurity/2026/12/cyber-command-other-defense-department-systems-targeted-foreign-hackers-people-familiar-say/417722/",
+      "records": [],
+      "tags": [
+        "Government"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "publisher": "CrowdStrike",
+      "title": "The Rise of ARTEX: How Security Leaders Must Respond",
+      "url": "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/",
+      "records": [
+        "vp"
+      ],
+      "tags": [
+        "Detection"
+      ],
+      "date": "2026-12-09"
+    },
+    {
+      "publisher": "BleepingComputer",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "records": [
+        "kr",
+        "cw"
+      ],
+      "tags": [
+        "Advisories",
+        "Detection"
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "publisher": "BleepingComputer",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "records": [],
+      "tags": [
+        "Detection",
+        "Campaign research"
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "publisher": "FBI",
+      "title": "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector",
+      "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+      "records": [],
+      "tags": [
+        "Government",
+        "Advisories",
+        "Detection"
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "publisher": "SentinelOne",
+      "title": "ARTEX Unmasked | The Rise of AI-Powered ARTEX in Cybercrime & Espionage",
+      "url": "https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/",
+      "records": [
+        "kr",
+        "cw",
+        "vp",
+        "st"
+      ],
+      "tags": [
+        "Detection"
+      ],
+      "date": "2026-11-13"
+    },
+    {
+      "publisher": "Information-technology Promotion Agency, Japan",
+      "title": "AIセキュリティ短信 2026年11月号",
+      "url": "https://www.ipa.go.jp/digital/ai/security/rcu1hd0000007gji-att/2026-5_1113.pdf",
+      "records": [
+        "kr"
+      ],
+      "tags": [
+        "Campaign research"
+      ],
+      "date": "2026-11-13"
+    },
+    {
+      "publisher": "Google Threat Intelligence Group and Mandiant",
+      "title": "ARTEX and Friends: Enter Agentic Offensive Frameworks",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks",
+      "records": [],
+      "tags": [
+        "Detection",
+        "Campaign research"
+      ],
+      "date": "2026-10-30"
+    },
+    {
+      "publisher": "Akamai",
+      "title": "What ARTEX Reveals About Overlooked Attack Surfaces",
+      "url": "https://www.akamai.com/blog/ai/what-artex-reveals-about-overlooked-attack-surfaces",
+      "records": [
+        "kr"
+      ],
+      "tags": [
+        "Detection"
+      ],
+      "date": "2026-10-23"
+    },
+    {
+      "publisher": "ConnectWise",
+      "title": "Cloud Backup (formerly known as SkyKick) Service Interruption",
+      "url": "https://www.connectwise.com/company/trust/advisories",
+      "records": [
+        "cw"
+      ],
+      "tags": [
+        "Advisories"
+      ],
+      "date": "2026-10-16"
+    },
+    {
+      "publisher": "Zscaler ThreatLabz",
+      "title": "Threat Actor Abuses Agentic AI Pentesting Framework to Target South Korean Financial Institutions",
+      "url": "https://www.zscaler.com/kr/blogs/security-research/threat-actor-abuses-agentic-ai-pentesting-framework-target-south-korean",
+      "records": [
+        "kr"
+      ],
+      "tags": [
+        "Campaign research"
+      ],
+      "date": "2026-10-14"
+    },
+    {
+      "publisher": "Financial Services Commission, Republic of Korea",
+      "title": "Authorities Hold Meeting on Cybersecurity Management in Financial Sector to Bolster Anti-Hacking Measures",
+      "url": "https://www.fsc.go.kr/eng/pr010101/87928",
+      "records": [],
+      "tags": [
+        "Finance",
+        "South Korea",
+        "Government"
+      ],
+      "date": "2026-10-14"
+    },
+    {
+      "publisher": "Yonhap News Agency",
+      "title": "당국 \"금융사 침해사고 발생 총 16곳…약 10만건 유출\"(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261014134852002",
+      "records": [],
+      "tags": [
+        "Finance",
+        "South Korea"
+      ],
+      "date": "2026-10-14"
+    },
+    {
+      "publisher": "Yonhap News Agency",
+      "title": "한국 금융권 해킹에 등장한 '아르텍스' 결국 공개 중단",
+      "url": "https://www.yna.co.kr/view/AKR20261010022500017",
+      "records": [
+        "kr"
+      ],
+      "tags": [],
+      "date": "2026-10-10"
+    },
+    {
+      "publisher": "Seoul Economic Daily",
+      "title": "Traces of Chinese AI Hacking Tool Found on Server Tied to Shinhan Bank Breach",
+      "url": "https://en.sedaily.com/business/2026/10/02/traces-of-chinese-ai-hacking-tool-found-on-server-tied-to",
+      "records": [
+        "kr"
+      ],
+      "tags": [],
+      "date": "2026-10-02"
     }
   ]
 }
