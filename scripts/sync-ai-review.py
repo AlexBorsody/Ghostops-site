@@ -29,24 +29,23 @@ class LocalLinks(HTMLParser):
                     self.paths.append(url.path)
 
 
-def render(path, data):
+def validate_identity(path, data):
     if path == "feed.xml":
-        return data.replace(ORIGIN.encode(), BRAND.encode())
-    if not path.endswith(".html"):
-        return data
-    page = data.decode()
-    # Social share cards belong to the branded link. Preserve the search canonical
-    # and NewsArticle entity identity published by the original magazine.
-    page = re.sub(r'<meta\b[^>]*>', lambda m: m[0].replace(ORIGIN, BRAND), page, flags=re.I)
-    def localize(match):
-        suffix = match[2].removeprefix(ORIGIN)
-        relative = posixpath.relpath(suffix.split("#")[0].split("?")[0] or ".", posixpath.dirname(path) or ".")
-        tail = re.search(r"[?#].*", suffix)
-        if suffix.split("#")[0].split("?")[0].endswith("/") or not suffix:
-            relative = relative.rstrip("/") + "/"
-        return match[1] + relative + (tail[0] if tail else "") + match[3]
-    page = re.sub(r'(<(?:a|img)\b[^>]*?\s(?:href|src)=")(' + re.escape(ORIGIN) + r'[^"]*)(")', localize, page, flags=re.I)
-    return page.encode()
+        root = ElementTree.fromstring(data)
+        urls = [element.text for element in root.findall(".//link")]
+        urls.extend(link.get("href") for link in root.findall(".//{http://www.w3.org/2005/Atom}link"))
+    elif path == "sitemap.xml":
+        urls = [element.text for element in ElementTree.fromstring(data).findall(".//{*}loc")]
+    elif path.endswith(".html"):
+        html = data.decode()
+        expected = BRAND + path.removesuffix("index.html")
+        if f'rel="canonical" href="{expected}"' not in html or ORIGIN in html:
+            raise ValueError(f"Correct the canonical URL in the published source: {path}")
+        return
+    else:
+        return
+    if not urls or any(not url or not url.startswith(BRAND) for url in urls):
+        raise ValueError(f"Correct the publication URLs in the published source: {path}")
 
 
 def main():
@@ -59,10 +58,9 @@ def main():
         needed = {"index.html", "about-our-founder/index.html", "feed.xml", "sitemap.xml", "assets/magazine.css"}
         if not needed.issubset(files) or not any(p.startswith("articles/") for p in files):
             raise ValueError("Incomplete upstream publication")
-        rendered = {path: render(path, file.read_bytes()) for path, file in files.items()}
+        rendered = {path: file.read_bytes() for path, file in files.items()}
         for path, data in rendered.items():
-            if path.endswith(".xml"):
-                ElementTree.fromstring(data)
+            validate_identity(path, data)
             if not path.endswith(".html"):
                 continue
             links = LocalLinks()

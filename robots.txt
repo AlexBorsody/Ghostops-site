@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 # Pages request noindex in their HTML metadata.
+Sitemap: https://ghostop.ai/ai-cybersecurity-review/sitemap.xml
