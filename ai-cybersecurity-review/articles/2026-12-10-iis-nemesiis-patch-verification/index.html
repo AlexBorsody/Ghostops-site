@@ -15,7 +15,7 @@
 <meta property="og:image" content="https://ghostop.ai/ai-cybersecurity-review/assets/att-network-recovery.webp">
 <meta property="og:image:alt" content="Rows of server racks in a data center">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"One GET request and two IIS fixes. Which one did you install?","description":"NemesIIS attacks put classic ASP.NET servers at risk. A second Microsoft fix landed two days later. Here’s how to verify the right update and investigate the time before it took effect.","datePublished":"2026-12-10","dateModified":"2026-12-10T23:04:36-05:00","author":{"@type":"Organization","name":"AI Cybersecurity Review editorial desk"},"publisher":{"@type":"Organization","name":"AI Cybersecurity Review","url":"https://ghostop.ai/ai-cybersecurity-review/"},"image":["https://ghostop.ai/ai-cybersecurity-review/assets/att-network-recovery.webp"],"mainEntityOfPage":"https://ghostop.ai/ai-cybersecurity-review/articles/2026-12-10-iis-nemesiis-patch-verification/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"One GET request and two IIS fixes. Which one did you install?","description":"NemesIIS attacks put classic ASP.NET servers at risk. A second Microsoft fix landed two days later. Here’s how to verify the right update and investigate the time before it took effect.","datePublished":"2026-12-10","dateModified":"2026-12-11T13:39:50Z","author":{"@type":"Organization","name":"AI Cybersecurity Review editorial desk"},"publisher":{"@type":"Organization","name":"AI Cybersecurity Review","url":"https://ghostop.ai/ai-cybersecurity-review/"},"image":["https://ghostop.ai/ai-cybersecurity-review/assets/att-network-recovery.webp"],"mainEntityOfPage":"https://ghostop.ai/ai-cybersecurity-review/articles/2026-12-10-iis-nemesiis-patch-verification/"}</script>
 </head>
 <body class="security">
 <a class="skip" href="#content">Skip to content</a>
@@ -26,7 +26,7 @@
 </header>
 <main class="wrap" id="content">
 <article class="feature">
-<small>Breaking news · IIS security · <time datetime="2026-12-10">December 10, 2026</time></small>
+<small>Breaking news · IIS security · <time datetime="2026-12-10">December 10, 2026</time> · <a href="#kev-update">Updated December 11</a></small>
 <h1>One GET request and two IIS fixes. Which one did you install?</h1><p class="deck">NemesIIS attacks put classic ASP.NET servers at risk. A second Microsoft fix landed two days later. Here’s how to verify the right update and investigate the time before it took effect.</p>
 <img class="article-photo" src="../../assets/att-network-recovery.webp" alt="Rows of server racks in a data center" fetchpriority="high">
 <small>Illustrative photograph · <a href="https://www.pexels.com/photo/325229/">Pexels</a></small>
@@ -44,6 +44,13 @@
 <p><small>Editorial update · <time datetime="2026-12-10T23:04:36-05:00">December 10, 2026, 11:04 p.m. Eastern</time></small></p>
 <p>Microsoft’s <a href="https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/addressing-cve-2026-105519-upgrade-guidance-and-azure-waf-mitigations/4581166">December 10 Azure guidance</a> provides a temporary rule for CVE-2026-105519 for teams already using Azure Web Application Firewall on Front Door, Application Gateway or Application Gateway for Containers. Check that the affected application’s traffic passes through the policy where the rule is enabled and set to block. A rule configured only to log leaves the request untouched.</p>
 <p>The rule covers known request patterns. Keep the Windows out-of-band update on the deployment list, verify installation and complete the required restart. Check the separate .NET Framework update for NemesIIS on each applicable host. <a href="https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519">Microsoft’s response guidance</a> also lists the Defender for Endpoint alert “Possible IIS web shell.” It can help prioritize an investigation. A quiet alert queue cannot clear a host.</p>
+</section>
+<section aria-labelledby="kev-update">
+<h2 id="kev-update">CISA records ransomware use of NemesIIS</h2>
+<p><small>Reporting update · <time datetime="2026-12-11T13:39:50Z">December 11, 2026, 8:39 a.m. Eastern</time></small></p>
+<p>In its <a href="https://github.com/cisagov/kev-data/commit/ab3a5e4e686c3b4803f8cb8833f3a021fcae8c7c">December 10 catalog revision</a>, CISA changed the ransomware-campaign field for NemesIIS from “Unknown” to “Known.” It added the separate IIS access-restriction flaw, CVE-2026-105519, with ransomware use listed as “Unknown.” Microsoft has confirmed exploitation of that second flaw. The unknown field refers specifically to its use in ransomware campaigns.</p>
+<p>The <a href="https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk">federal civilian executive branch</a> remediation deadline is December 12 for NemesIIS and December 13 for CVE-2026-105519. Other operators can use the catalog dates to prioritize exposed hosts.</p>
+<p>In a <a href="https://www.acronis.com/en/blog/posts/critical-nemesiis-vulnerability-in-iis-and-aspnet-what-you-need-to-know/">December 10 update on NemesIIS</a>, the Acronis Threat Research Unit reported that attackers stole ASP.NET machine keys on some compromised servers. It also saw scheduled tasks reinstall an implant. On an exposed server, record which keys were rotated, who verified the rotation across the application’s nodes, and whether a persistence check found a way back in after the restart.</p>
 </section>
 <h2>A useful precedent</h2>
 <p>Microsoft’s <a href="https://learn.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-034">2015 HTTP.sys bulletin</a> also concerned a Windows server receiving a crafted HTTP request. That update repaired the HTTP.sys driver. NemesIIS concerns classic ASP.NET’s compilation pipeline. For a team running AI services on Windows infrastructure, the same inventory question applies to the hosting tier: which component handled the request, and what evidence shows its fix is running?</p>
