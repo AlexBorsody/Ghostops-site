@@ -1,0 +1,22 @@
+.pub-tools,.pub-dialog{--accent:var(--pub-color,#153a5d);font:600 14px/1.4 system-ui,sans-serif;color:#20272b;text-transform:none;letter-spacing:normal}
+.pub-tools{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:0 1.25em;max-width:1180px;margin:auto;padding:7px 3%;border-bottom:1px solid #8885;background:#fffdf9}
+.pub-tools a,.pub-tools button,.pub-dialog button,.pub-actions a{appearance:none;font:inherit;color:inherit;cursor:pointer;background:transparent;border:0;border-radius:0;padding:9px 0;margin:0;text-decoration:none;letter-spacing:normal;text-transform:none;width:auto;height:auto}
+.pub-tools a:hover,.pub-tools button:hover,.pub-dialog a:hover,.pub-dialog button:hover{text-decoration:underline;text-underline-offset:4px}
+.pub-tools [data-follow],.pub-feed button{order:5;background:var(--accent);color:white;padding:9px 16px}
+.pub-tools [type]{order:3}
+dialog.pub-dialog{position:fixed;margin:auto;inset:0;padding:clamp(20px,5vw,34px);width:min(92vw,510px);max-height:85vh;overflow:auto;box-sizing:border-box;border:0;border-top:5px solid var(--accent);background:#fffdf9;text-align:left;z-index:9999}
+.pub-dialog::backdrop{background:#10171ccb}
+.pub-dialog .pub-close{float:right;font:28px/1 system-ui;padding:0 6px}
+.pub-dialog h2{font:bold 32px/1.15 Georgia,serif;letter-spacing:-.03em;color:#20272b;margin:0 0 16px}
+.pub-dialog h3{font:bold 17px/1.3 system-ui;color:var(--accent);margin:22px 0 4px}
+.pub-dialog p{font:400 15px/1.55 system-ui;color:#343d42;margin:0 0 14px}
+.pub-dialog .pub-note,.pub-dialog [role=status]{font-size:13px;color:#52575a;margin:14px 0 0}
+.pub-dialog p a{color:var(--accent);text-decoration:underline}
+.pub-dialog input{font:16px system-ui;box-sizing:border-box;width:100%;min-width:0;background:white;color:#20272b;padding:10px;border:1px solid #898e91;border-radius:0}
+.pub-feed,.pub-actions{display:flex;gap:8px}
+.pub-feed button{flex-shrink:0}
+.pub-actions{flex-wrap:wrap}
+.pub-actions a,.pub-actions button{border:1px solid #a4a8a6;padding:9px 12px}
+.pub-list a{display:block;padding:14px 0;border-bottom:1px solid #ccc;font:bold 19px/1.25 Georgia,serif;color:var(--accent);text-decoration:none}
+@media(max-width:500px){.pub-tools{font-size:13px;gap:0 12px;justify-content:center;padding-inline:0}.pub-tools [data-follow]{padding:9px 11px}}
+@media print{.pub-tools,.pub-dialog,header nav,.skip,.skip-link{display:none!important}article{color:black;max-width:none}}
