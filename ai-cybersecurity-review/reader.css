@@ -31,3 +31,29 @@ a.source,a.text-link,.pub-tools button,.pub-tools [data-follow],.pub-dialog p a,
 a[href]:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 footer .feed-icon,.journal-foot .journal-rss{display:inline-flex;min-width:30px;min-height:30px;padding:5px;align-items:center;justify-content:center;border:0;background:transparent}
 footer .feed-icon svg,.journal-foot .journal-rss svg{width:14px;height:14px}
+
+footer .edition-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+  margin-block: .5rem;
+}
+footer a.edition-social {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  min-height: 36px;
+  padding: .45rem .7rem;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  color: inherit;
+  font: 600 .84rem/1.2 system-ui, sans-serif;
+  letter-spacing: normal;
+  text-transform: none;
+}
+footer a.edition-social:hover,
+footer a.edition-social:focus-visible {
+  background: color-mix(in srgb, currentColor 10%, transparent);
+}
+@media print { footer .edition-links { display: none } }
