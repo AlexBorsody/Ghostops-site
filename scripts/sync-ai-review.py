@@ -13,7 +13,7 @@ FOLDER = "operational-security-review"
 ORIGIN = f"https://alexborsody.github.io/{FOLDER}/"
 BRAND = "https://ghostop.ai/ai-cybersecurity-review/"
 DEST = Path(__file__).resolve().parents[1] / "ai-cybersecurity-review"
-PUBLIC = re.compile(r"(?:index\.html|about-our-founder/index\.html|articles/[a-z0-9-]+/index\.html|feed\.xml|sitemap\.xml|assets/[a-zA-Z0-9_-]+\.(?:css|webp|jpe?g|png|avif|gif|woff2?))")
+PUBLIC = re.compile(r"(?:reader\.(?:css|js)|index\.html|about-our-founder/index\.html|articles/[a-z0-9-]+/index\.html|feed\.xml|sitemap\.xml|assets/[a-zA-Z0-9_-]+\.(?:css|webp|jpe?g|png|avif|gif|woff2?))")
 
 
 class LocalLinks(HTMLParser):

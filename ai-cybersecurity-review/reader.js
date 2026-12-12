@@ -1,7 +1,7 @@
 (()=>{
  const bar=document.querySelector('.pub-tools');
  if(!bar)return;
- const feed=bar.querySelector('[type="application/rss+xml"]').href;
+ const feed=bar.querySelector('[data-follow]').href;
  const page=document.querySelector('link[rel="canonical"]')?.href||location.href.split(/[?#]/)[0];
  const title=document.querySelector('h1')?.textContent.trim()||document.title;
  const action=(label,fn,host=bar)=>{
